@@ -1,0 +1,35 @@
+// Declare a global variable
+const browserVersion = "Chrome";
+
+// Create a function
+function getBrowserVersion() {
+
+    // Check if the browser is Chrome
+    if (browserVersion === "Chrome") {
+        // Declare a local variable using var
+        var browserVersion = "Edge";
+    }
+
+    // Print the browser version
+    console.log("Using var:", browserVersion);
+}
+
+// Call the function
+getBrowserVersion();
+
+
+// Create another function using let
+function getBrowserVersionLet() {
+
+    // Check if the browser is Chrome
+    if (browserVersion === "Chrome") {
+        // Declare a local variable using let
+        let browserVersion = "Edge";
+    }
+
+    // Print the browser version
+    console.log("Using let:", browserVersion);
+}
+
+// Call the function
+getBrowserVersionLet();
